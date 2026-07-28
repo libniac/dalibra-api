@@ -1,6 +1,8 @@
 # Binaries and build output
 /bin/
 /dist/
+/api
+/uploads/
 *.exe
 *.exe~
 *.dll
@@ -21,4 +23,3 @@ coverage.*
 .idea/
 .vscode/
 .DS_Store
-
